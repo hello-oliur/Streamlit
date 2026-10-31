@@ -1,0 +1,10 @@
+streamlit>=1.37
+pandas
+numpy
+plotly
+scipy
+fpdf2
+scikit-learn
+xgboost
+shap
+joblib
